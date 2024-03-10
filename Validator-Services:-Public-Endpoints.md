@@ -1,3 +1,5 @@
+## froopyland public endpoints
+
 <table border="0" class="chainservice">
           <tr>
             <td class="enunc">RPC:</td>
